@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Кафе «Шаурма» – Меню</title>
+  <!-- Telegram WebApp API script enables integration with Telegram.  -->
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+  <link rel="icon" href="/images/placeholder.png" type="image/png" />
+  <style>
+    /* Basic styling for the mini‑app. Adjust as needed or replace with
+       a framework like TailwindCSS. Use variables from Telegram theme
+       when available. */
+    body {
+      margin: 0;
+      font-family: system-ui, sans-serif;
+      background: var(--tg-theme-bg-color, #ffffff);
+      color: var(--tg-theme-text-color, #000000);
+      padding: 16px;
+    }
+    h1, h2 {
+      margin-top: 0;
+    }
+    button {
+      padding: 10px 16px;
+      font-size: 16px;
+      border: none;
+      background-color: var(--tg-theme-button-color, #0088cc);
+      color: var(--tg-theme-button-text-color, #ffffff);
+      border-radius: 4px;
+      cursor: pointer;
+    }
+    button:active {
+      opacity: 0.9;
+    }
+    .dish-card {
+      border: 1px solid var(--tg-theme-hint-color, #ddd);
+      border-radius: 4px;
+      margin-bottom: 12px;
+      overflow: hidden;
+    }
+    .dish-card img {
+      width: 100%;
+      display: block;
+    }
+    .dish-card-content {
+      padding: 8px 12px;
+    }
+    .error {
+      color: #c00;
+    }
+  </style>
+</head>
+<body>
+  <!-- Root element for our application -->
+  <div id="app"></div>
+  <!-- Application script -->
+  <script src="/app.js"></script>
+</body>
+</html>

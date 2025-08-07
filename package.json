@@ -1,0 +1,12 @@
+{
+  "name": "shawarma-mini-app",
+  "version": "1.0.0",
+  "description": "Shawarma cafe menu Telegram Mini App",
+  "scripts": {
+    "start": "node server/index.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.18.2"
+  }
+}

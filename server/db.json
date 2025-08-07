@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "name": "Шаурма с курицей",
+    "description": "Классическая шаурма с курицей и свежими овощами.",
+    "price": 6.99,
+    "category": "Шаурма",
+    "filters": ["острая"],
+    "image": "/images/placeholder.png"
+  },
+  {
+    "id": 2,
+    "name": "Шаурма с говядиной",
+    "description": "Сочная шаурма с говядиной, овощами и фирменным соусом.",
+    "price": 7.99,
+    "category": "Шаурма",
+    "filters": ["без лука"],
+    "image": "/images/placeholder.png"
+  }
+]
